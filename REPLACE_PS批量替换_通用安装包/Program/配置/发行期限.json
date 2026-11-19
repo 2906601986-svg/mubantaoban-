@@ -1,0 +1,5 @@
+﻿{
+  "schema": "ReplaceBatchOfflineDurationV1",
+  "durationMinutes": 0,
+  "description": "0 = 永久；5、60、180 或其它正整数 = 首次成功启动后可使用的分钟数"
+}

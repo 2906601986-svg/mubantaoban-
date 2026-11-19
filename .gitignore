@@ -1,0 +1,30 @@
+# Generated projects, packages and runtime data
+**/独立脚本存档/
+**/输出/
+**/发行记录/
+**/替换完成文件/
+**/日志/
+**/图片素材/
+**/Program/配置/.replace-runtime-state.json
+**/Program/配置/photoshop-connection.json
+**/Program/配置/access-cycle.json
+**/Program/配置/app-file-paths.json
+
+# New customer templates and workbooks are not versioned here.
+*.psd
+*.psb
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.png
+*.jpg
+*.jpeg
+
+# Required generic starter assets are intentionally retained.
+!REPLACE_PS批量替换_通用安装包/模板/GenericTextTemplate.psb
+!REPLACE_PS批量替换_通用安装包/表格/GenericTextTemplate_BatchInfo.xlsx
+!REPLACE_PS批量替换_通用安装包/Program/启动资源/br-particle-logo.png
+!REPLACE_PS批量替换_通用安装包/Program/启动资源/replace-photonic-progress.png
+!REPLACE_PS批量替换_通用安装包/Program/启动资源/ReplaceBatch-logo.png
+!REPLACE_PS批量替换_通用安装包/Program/启动资源/ReplaceBatch.ico
